@@ -6,7 +6,7 @@
     "Description": "Keep every container shipshape. Monitor and manage Docker and Podman from your panel.",
     "Icon": "dockyard",
     "Category": "System Information",
-    "Version": "1.0.1",
+    "Version": "1.0.2",
     "License": "MIT",
     "Authors": [
       {

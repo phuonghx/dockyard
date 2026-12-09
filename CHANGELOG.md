@@ -4,6 +4,10 @@ versions follow [Semantic Versioning](https://semver.org).
 
 ## [Unreleased]
 
+## [1.0.2] - 2026-12-09
+### Fixed
+- Volume and network rows no longer raise a `TypeError` on every refresh: the image tag chip read `tags`, which only images have. This flooded the Plasma log and wasted CPU.
+
 ## [1.0.1] - 2026-11-27
 ### Fixed
 - Text in the tabs, the status tokens and the chips (for example "In use" and image tags) is now centred instead of sticking to the left edge.

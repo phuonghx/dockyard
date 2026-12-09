@@ -61,7 +61,7 @@ Item {
                 spacing: Theme.s(6)
                 Txt { width: Math.min(implicitWidth, parent.width - (tagChip.visible ? tagChip.width + parent.spacing : 0)); text: row.title; kind: "body"; strong: true; elide: Text.ElideRight
                       font.family: row.type === "volume" && row.r && row.r.anonymous ? Theme.mono : Theme.sans }
-                Chip { id: tagChip; visible: row.type === "image" && !!row.r && row.r.tags.length > 0; text: row.parts.tag + (row.r && row.r.tags.length > 1 ? " +" + (row.r.tags.length - 1) : ""); mono: true; height: Theme.s(17) }
+                Chip { id: tagChip; visible: row.type === "image" && !!row.r && row.r.tags.length > 0; text: row.type === "image" && row.r ? row.parts.tag + (row.r.tags.length > 1 ? " +" + (row.r.tags.length - 1) : "") : ""; mono: true; height: Theme.s(17) }
                 Chip { visible: row.type === "volume" && !!row.r && row.r.anonymous; text: L10n.t("anonymous"); height: Theme.s(17) }
                 Chip { visible: row.type === "network" && !!row.r && row.r.system; text: L10n.t("system"); height: Theme.s(17) }
             }
